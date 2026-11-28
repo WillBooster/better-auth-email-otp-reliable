@@ -66,7 +66,7 @@
     "oxlint": "1.94.0",
     "oxlint-tsgolint": "7.0.2007",
     "semantic-release": "25.0.9",
-    "vitest": "5.1.0"
+    "vitest": "5.1.1"
   },
   "peerDependencies": {
     "better-auth": ">=1.7.16 <1.8.0",
