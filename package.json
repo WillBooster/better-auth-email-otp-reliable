@@ -65,7 +65,7 @@
     "build-ts": "21.0.44",
     "drizzle-orm": "0.45.4",
     "lefthook": "2.3.2",
-    "miniflare": "5.20261208.1",
+    "miniflare": "4.20260730.0",
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "semantic-release": "26.0.2",
