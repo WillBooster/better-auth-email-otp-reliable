@@ -11,5 +11,14 @@
         "newValue != currentValue and $matchRegexOrGlob(newValue, '/^[~^=<>]*v?(8[.]0[.]0)$/')",
       ],
     },
+    // 5.20261208.1: Every update of PR #127 was reverted.
+    {
+      "enabled": false,
+      "matchDepNames": ["miniflare"],
+      "matchJsonata": [
+        "$matchRegexOrGlob(newVersion, '/^v?(5[.]20261208[.]1)$/')",
+        "newValue != currentValue and $matchRegexOrGlob(newValue, '/^[~^=<>]*v?(5[.]20261208[.]1)$/')",
+      ],
+    },
   ],
 }
