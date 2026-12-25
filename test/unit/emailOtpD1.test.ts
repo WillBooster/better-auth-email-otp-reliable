@@ -8,7 +8,21 @@ import { reliableEmailOTP } from '../../src/index.js';
 import { schema, schemaSql } from '../helpers/authDatabase.js';
 
 test('D1 concurrent sends and rotations work with a readonly adapter', async () => {
-  const worker = new Miniflare({ modules: true, script: 'export default {};', d1Databases: ['DB'] });
+  const worker = new Miniflare({
+    workers: [
+      {
+        config: {
+          name: 'test',
+          compatibilityDate: '2026-12-01',
+          manifest: {
+            mainModule: 'index.mjs',
+            modules: { 'index.mjs': { type: 'esm', contents: 'export default {};' } },
+          },
+          env: { DB: { type: 'd1' } },
+        },
+      },
+    ],
+  });
   try {
     const database = await worker.getD1Database('DB');
     await database.batch(
