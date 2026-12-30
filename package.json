@@ -15,7 +15,8 @@
     "url": "git+https://github.com/WillBooster/better-auth-email-otp-reliable.git"
   },
   "files": [
-    "dist/"
+    "dist/",
+    "NOTICE"
   ],
   "type": "module",
   "main": "dist/index.cjs",
