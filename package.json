@@ -59,7 +59,7 @@
     "@types/bun": "1.5.0",
     "@types/node": "26.6.12",
     "@willbooster/oxlint-config": "1.4.9",
-    "@willbooster/wb": "26.0.11",
+    "@willbooster/wb": "26.5.1",
     "better-auth": "1.7.32",
     "better-sqlite3": "13.2.0",
     "build-ts": "22.0.2",
@@ -76,7 +76,7 @@
     "zod": "4.6.7"
   },
   "overrides": {
-    "@semantic-release/npm": "npm:@willbooster/wb@26.0.11",
+    "@semantic-release/npm": "npm:@willbooster/wb@26.5.1",
     "ws": "8.23.4"
   },
   "engines": {
